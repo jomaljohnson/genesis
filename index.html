@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genesis | Luxury Business Development</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <img src="images/logo.png" alt="Genesis Logo">
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <nav id="nav-menu">
+        <a href="#home" onclick="toggleMenu()">Home</a>
+        <a href="#services" onclick="toggleMenu()">Services</a>
+        <a href="#gallery" onclick="toggleMenu()">Portfolio</a>
+        <a href="#about" onclick="toggleMenu()">About</a>
+        <a href="#contact" class="nav-btn" onclick="toggleMenu()">Get a Quote</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <video autoplay muted loop playsinline class="hero-video">
+        <source src="videos/luxury-bg.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1 class="luxury-title">
+            Crafting <span class="gold-text shimmer">Luxury Spaces</span>
+        </h1>
+        <p>Premium Remodeling • Immersive 3D Designs • Smart Security</p>
+        <div class="hero-btns">
+            <button class="btn-primary pulse-btn" onclick="scrollToSection('services')">Our Services</button>
+            <button class="btn-secondary" onclick="scrollToSection('gallery')">View Portfolio</button>
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <h2 class="section-title reveal">Our Expertise</h2>
+    <div class="service-container">
+        <div class="card reveal">
+            <h3>Remodeling</h3>
+            <p>Kitchen, Bedroom, Bathroom & Living Room luxury transformations.</p>
+        </div>
+        <div class="card reveal">
+            <h3>3D Design</h3>
+            <p>Interior & exterior renderings with cinematic walkthrough visuals.</p>
+        </div>
+        <div class="card reveal">
+            <h3>CCTV Systems</h3>
+            <p>Advanced smart surveillance solutions for modern security.</p>
+        </div>
+    </div>
+</section>
+
+<section id="gallery">
+    <h2 class="section-title reveal">Our Portfolio</h2>
+    <div class="gallery-grid" id="image-gallery"></div>
+</section>
+
+<section id="about">
+    <div class="about-content reveal">
+        <h2>The Genesis Vision</h2>
+        <p>We blend timeless craftsmanship with cutting-edge visualization technology to create architectural experiences that define luxury.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact-card reveal">
+        <h2>Start Your Project</h2>
+        <p>Email: genesisbd@gmail.com</p>
+        <p>WhatsApp: +1 (619) 643-2111</p>
+        <a href="https://wa.me/16196432111?text=Hello%20Genesis%20Business%20Development" target="_blank" class="btn-primary pulse-btn">Message Us on WhatsApp</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Genesis Business Development | Designed for Excellence
+</footer>
+
+<div class="floating-contact">
+    <a href="https://wa.me/16196432111" target="_blank" class="float-btn whatsapp">
+        <i class="fab fa-whatsapp"></i>
+        <span>WhatsApp</span>
+    </a>
+    <a href="mailto:genesisbd@gmail.com?subject=Inquiry%20from%20Website" class="float-btn email">
+        <i class="fas fa-envelope"></i>
+        <span>Email Us</span>
+    </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
